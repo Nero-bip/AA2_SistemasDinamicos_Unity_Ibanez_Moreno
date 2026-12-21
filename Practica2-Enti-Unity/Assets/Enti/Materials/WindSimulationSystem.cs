@@ -1,5 +1,5 @@
 using UnityEngine;
-[ExecuteAlways]
+
 public class Wind : MonoBehaviour
 {
     public GameObject brush;
@@ -29,6 +29,8 @@ public class Wind : MonoBehaviour
         Shader.SetGlobalFloat("_InteractionStrength", InteractionStrength);
         Shader.SetGlobalFloat("_Turbulence", Turbulence);
         Shader.SetGlobalFloat("_WindIntensity", WindIntensity);
+        Shader.SetGlobalFloat("_BrushRadius", brush.radius);
+
 
     }
 }

@@ -145552,6 +145552,59 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 510b2f7e8ef297543bf9149af99d80e7, type: 3}
+--- !u!1 &621408997
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 621408999}
+  - component: {fileID: 621408998}
+  m_Layer: 0
+  m_Name: WindController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &621408998
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 621408997}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cdf9a6dd40315bc4f829af05ff6dfdb1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Wind
+  brush: {fileID: 223838928}
+  WindRadius: 0
+  WindEffectTime: 0
+  WindSpeed: 1
+  WindDirectionRotation: 1
+  WindStrength: 0.5
+  InteractionStrength: 0
+  Turbulence: 1
+  WindIntensity: 0.5
+--- !u!4 &621408999
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 621408997}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 168.875, y: 44.0653, z: 112.008}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 708258373}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &621618303 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7986240999827679319, guid: 81fceeb7213d37446843160d91ac1fab, type: 3}
@@ -166510,6 +166563,7 @@ Transform:
   - {fileID: 2042694254}
   - {fileID: 1615105887}
   - {fileID: 1091259874}
+  - {fileID: 621408999}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &708357237
@@ -393981,7 +394035,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1687907452}
-  - component: {fileID: 1687907453}
   m_Layer: 0
   m_Name: StartPoint
   m_TagString: Untagged
@@ -394004,27 +394057,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1687907453
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1687907451}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cdf9a6dd40315bc4f829af05ff6dfdb1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Wind
-  brush: {fileID: 223838928}
-  WindRadius: 0
-  WindEffectTime: 0
-  WindSpeed: 0.1
-  WindDirectionRotation: 1
-  WindStrength: 0.5
-  InteractionStrength: 0
-  Turbulence: 1
-  WindIntensity: 0.5
 --- !u!1001 &1687916536
 PrefabInstance:
   m_ObjectHideFlags: 0

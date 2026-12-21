@@ -167,7 +167,7 @@ MonoBehaviour:
     x: 0
     y: 0
     width: 1506
-    height: 877
+    height: 531
   m_MinSize: {x: 200, y: 56}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
@@ -190,8 +190,8 @@ MonoBehaviour:
     serializedVersion: 2
     x: 0
     y: 0
-    width: 100
-    height: 877
+    width: 298
+    height: 531
   m_MinSize: {x: 201, y: 226}
   m_MaxSize: {x: 4001, y: 4026}
   m_ActualView: {fileID: 17}
@@ -214,10 +214,10 @@ MonoBehaviour:
   m_Children: []
   m_Position:
     serializedVersion: 2
-    x: 100
+    x: 298
     y: 0
-    width: 1406
-    height: 877
+    width: 1208
+    height: 531
   m_MinSize: {x: 202, y: 226}
   m_MaxSize: {x: 4002, y: 4026}
   m_ActualView: {fileID: 18}
@@ -245,9 +245,9 @@ MonoBehaviour:
   m_Position:
     serializedVersion: 2
     x: 0
-    y: 877
+    y: 531
     width: 1506
-    height: 56
+    height: 402
   m_MinSize: {x: 231, y: 276}
   m_MaxSize: {x: 10001, y: 10026}
   m_ActualView: {fileID: 16}
@@ -2902,9 +2902,9 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 956
+    y: 610
     width: 1505
-    height: 30
+    height: 376
   m_SerializedDataModeController:
     m_DataMode: 0
     m_PreferredDataMode: 0
@@ -2941,20 +2941,20 @@ MonoBehaviour:
   m_LastFolders:
   - Assets/Enti/Materials
   m_LastFoldersGridSize: 16
-  m_LastProjectPath: C:\Users\User\Downloads\Practica2-Enti-Unity\Practica2-Enti-Unity
+  m_LastProjectPath: C:\Users\User\Documents\AA2_SistemasDinamicos_Unity_Ibanez_Moreno\Practica2-Enti-Unity
   m_LockTracker:
     m_IsLocked: 0
   m_LastLocalAssetsSearchArea: 1
   m_FolderTreeState:
-    scrollPos: {x: 0, y: 118}
+    scrollPos: {x: 0, y: 0}
     m_SelectedIDs:
-    - m_Data: 80030
+    - m_Data: 75536
     m_LastClickedID:
-      m_Data: 80030
+      m_Data: 75536
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 79734
-    - m_Data: 80028
+    - m_Data: 75522
+    - m_Data: 75524
     - m_Data: 1000000000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
@@ -2986,9 +2986,7 @@ MonoBehaviour:
     m_SelectedIDs: []
     m_LastClickedID:
       m_Data: 0
-    m_ExpandedIDs:
-    - m_Data: 0
-    - m_Data: 79734
+    m_ExpandedIDs: []
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -3015,14 +3013,15 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
   m_ListAreaState:
-    m_SelectedInstanceIDs: []
-    m_LastClickedInstanceID: 0
+    m_SelectedInstanceIDs:
+    - m_Data: -238822
+    m_LastClickedInstanceID: -238822
     m_HadKeyboardFocusLastEvent: 1
     m_ExpandedInstanceIDs: []
     m_RenameOverlay:
       m_UserAcceptedRename: 0
-      m_Name: Foliage
-      m_OriginalName: Foliage
+      m_Name: 
+      m_OriginalName: 
       m_EditFieldRect:
         serializedVersion: 2
         x: 0
@@ -3030,10 +3029,10 @@ MonoBehaviour:
         width: 0
         height: 0
       m_UserData:
-        m_Data: 594
+        m_Data: 0
       m_IsWaitingForDelay: 0
       m_IsRenaming: 0
-      m_OriginalEventType: 0
+      m_OriginalEventType: 11
       m_IsRenamingFilename: 1
       m_TrimLeadingAndTrailingWhitespace: 0
       m_ClientGUIView: {fileID: 10}
@@ -3071,8 +3070,8 @@ MonoBehaviour:
     serializedVersion: 2
     x: 0
     y: 79
-    width: 99
-    height: 851
+    width: 297
+    height: 505
   m_SerializedDataModeController:
     m_DataMode: 0
     m_PreferredDataMode: 0
@@ -3088,12 +3087,15 @@ MonoBehaviour:
     m_DynamicPanelBehavior: 0
   m_SceneHierarchy:
     m_TreeViewState:
-      scrollPos: {x: 0, y: 0}
-      m_SelectedIDs: []
+      scrollPos: {x: 0, y: 140}
+      m_SelectedIDs:
+      - m_Data: -238822
       m_LastClickedID:
-        m_Data: 0
+        m_Data: -238822
       m_ExpandedIDs:
-      - m_Data: -1334
+      - m_Data: -72016
+      - m_Data: -68740
+      - m_Data: 83808
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -3140,10 +3142,10 @@ MonoBehaviour:
     m_TextWithWhitespace: "Scene\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 100
+    x: 298
     y: 79
-    width: 1404
-    height: 851
+    width: 1206
+    height: 505
   m_SerializedDataModeController:
     m_DataMode: 0
     m_PreferredDataMode: 0
@@ -3742,9 +3744,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 164.3249, y: 42.993027, z: 106.91241}
+    m_Target: {x: 169.45288, y: 41.483955, z: 105.9257}
     speed: 2
-    m_Value: {x: 164.3249, y: 42.993027, z: 106.91241}
+    m_Value: {x: 169.45288, y: 41.483955, z: 105.9257}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -3790,9 +3792,9 @@ MonoBehaviour:
     m_GridAxis: 1
     m_gridOpacity: 0.5
   m_Rotation:
-    m_Target: {x: -0.120209984, y: -0.69276965, z: 0.11879013, w: -0.70112514}
+    m_Target: {x: -0.17662162, y: -0.7142517, z: 0.19446482, w: -0.6487701}
     speed: 2
-    m_Value: {x: -0.12372458, y: -0.69009984, z: 0.12153184, w: -0.7026269}
+    m_Value: {x: -0.17856073, y: -0.7136401, z: 0.19659996, w: -0.6482147}
   m_Size:
     m_Target: 4.332786
     speed: 2
@@ -4009,9 +4011,8 @@ MonoBehaviour:
     m_DynamicPanelContainerData: []
     m_OverlaysVisible: 1
     m_DynamicPanelBehavior: 0
-  m_ObjectsLockedBeforeSerialization:
-  - {fileID: 0}
-  m_InstanceIDsLockedBeforeSerialization: 6a040100
+  m_ObjectsLockedBeforeSerialization: []
+  m_InstanceIDsLockedBeforeSerialization: 
   m_PreviewResizer:
     m_CachedPref: 399
     m_ControlHash: 1412526313
@@ -4021,5 +4022,5 @@ MonoBehaviour:
   m_GlobalObjectId: 
   m_InspectorMode: 0
   m_LockTracker:
-    m_IsLocked: 1
+    m_IsLocked: 0
   m_PreviewWindow: {fileID: 0}
